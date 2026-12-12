@@ -21,3 +21,6 @@
 #define SYS_mkdir  20
 #define SYS_close  21
 #define SYS_sync   22
+// Added for last assignment :D
+#define SYS_vmprint 23
+#define SYS_vmstat  24
